@@ -1,3 +1,10 @@
+## [1.84.0] - 2026-11-30
+
+### Changed
+
+- Synced icon set with `lucide-static` 1.84.0 (2,465 icons; 12 icons added,
+  artwork of 1 existing icon changed, none removed).
+
 ## [1.83.0] - 2026-11-28
 
 ### Changed
@@ -125,6 +132,7 @@
 - `LucideIcon` enum, `LucideSvgIcon` component, and `LucideIconFactory`
   with bundled Lucide SVG assets.
 
+[1.84.0]: https://github.com/dr0idbot/v-lucide-icons/compare/v1.83.0...v1.84.0
 [1.83.0]: https://github.com/dr0idbot/v-lucide-icons/compare/v1.80.0...v1.83.0
 [1.80.0]: https://github.com/dr0idbot/v-lucide-icons/compare/v1.76.0...v1.80.0
 [1.76.0]: https://github.com/dr0idbot/v-lucide-icons/compare/v1.73.0...v1.76.0
