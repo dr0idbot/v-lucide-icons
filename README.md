@@ -15,7 +15,7 @@ Renders icons through the native `<vaadin-icon>` web component via Vaadin's `Svg
 <dependency>
     <groupId>io.github.dr0idbot</groupId>
     <artifactId>v-lucide-icons</artifactId>
-    <version>1.86.0</version>
+    <version>1.87.0</version>
 </dependency>
 ```
 
@@ -60,7 +60,7 @@ into the `<vaadin-icon>` shadow DOM.
 
 ### Public Types
 
-- **`LucideIcon`** — enum of all 2,491 Lucide icons (lucide-static **1.86.0**)
+- **`LucideIcon`** — enum of all 2,502 Lucide icons (lucide-static **1.87.0**)
 - **`LucideSvgIcon`** — extends Vaadin's `SvgIcon`
 - **`LucideIconFactory`** — creates and validates icon instances
 - **`LucideLineCap`** / **`LucideLineJoin`** — stroke cap and join shapes
@@ -72,7 +72,7 @@ local build and the icon regeneration workflow, and [RELEASE.md](RELEASE.md)
 for the maintainer release procedure.
 
 The add-on version always mirrors the upstream `lucide-static` version from
-which its icons are sourced (e.g. add-on `1.86.0` = Lucide `1.86.0` assets).
+which its icons are sourced (e.g. add-on `1.87.0` = Lucide `1.87.0` assets).
 
 ## License
 
