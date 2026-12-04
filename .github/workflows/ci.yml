@@ -3,8 +3,25 @@ name: CI
 on:
   push:
     branches: [master]
+    paths-ignore:
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'RELEASE.md'
+      - 'CONTRIBUTING.md'
+      - 'LICENSE'
   pull_request:
     branches: [master]
+    paths-ignore:
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'RELEASE.md'
+      - 'CONTRIBUTING.md'
+      - 'LICENSE'
+
+env:
+  # -ntp is the runner default; keep it when overriding MAVEN_ARGS.
+  # Retry transient Central/CDN hiccups instead of failing the run.
+  MAVEN_ARGS: -ntp -Daether.connector.http.retryHandler.count=2 -Dmaven.wagon.http.retryHandler.count=2
 
 jobs:
   build:
