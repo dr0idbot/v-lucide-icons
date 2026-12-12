@@ -1,3 +1,9 @@
+## [Unreleased]
+
+### Changed
+
+- Synced icon set with `lucide-static` 1.88.0 (2,506 icons; 4 icons added, no artwork changes, none removed).
+
 ## [1.87.0] - 2026-12-04
 
 ### Changed
