@@ -3,7 +3,7 @@
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.dr0idbot/v-lucide-icons)](https://central.sonatype.com/artifact/io.github.dr0idbot/v-lucide-icons)
 [![CI](https://github.com/dr0idbot/v-lucide-icons/actions/workflows/ci.yml/badge.svg)](https://github.com/dr0idbot/v-lucide-icons/actions/workflows/ci.yml)
 
-Server-side [Lucide](https://lucide.dev) icon integration for **Vaadin 24.2+**, **Java 17+**.
+Server-side [Lucide](https://lucide.dev) icon integration for **Vaadin 24.2+**.
 
 Renders icons through the native `<vaadin-icon>` web component via Vaadin's `SvgIcon` class. SVGs are served as static classpath resources — no inline SVG injection.
 
@@ -30,13 +30,13 @@ var icon = LucideIcon.STAR.create();
 icon.setColor("#ff6b00");           // stroke color via CSS color
 icon.setSize("48px");               // width & height
 icon.setStrokeWidth(1.5);           // SVG stroke width
-icon.setFill("currentColor");       // fill paint (default: none)
+icon.setFill("#f8ccac");            // fill paint (default: none)
 icon.setStrokeLinecap(LucideLineCap.SQUARE);    // BUTT | ROUND | SQUARE
 icon.setStrokeLinejoin(LucideLineJoin.MITER);   // BEVEL | MITER | ROUND
 
 // Accessibility
-icon.setDecorative(true);           // hide from screen readers
 icon.setAriaLabel("Star rating");   // labelled
+icon.setDecorative(true);           // hide from screen readers
 ```
 
 ## API
@@ -65,14 +65,14 @@ into the `<vaadin-icon>` shadow DOM.
 - **`LucideIconFactory`** — creates and validates icon instances
 - **`LucideLineCap`** / **`LucideLineJoin`** — stroke cap and join shapes
 
-## Contributing
+## Versioning
 
-Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for the
-local build and the icon regeneration workflow, and [RELEASE.md](RELEASE.md)
-for the maintainer release procedure.
-
-The add-on version always mirrors the upstream `lucide-static` version from
-which its icons are sourced (e.g. add-on `1.87.0` = Lucide `1.87.0` assets).
+The add-on version mirrors the upstream `lucide-static` version from which
+its icons are generated (e.g. add-on `1.87.0` = Lucide `1.87.0` assets).
+Upstream releases frequently, and not every upstream version is published
+to Maven Central. Intermediate sync states are preserved in this repository
+as annotated `lucide-<version>` snapshot tags, while the latest synced
+version is published to Maven Central as a `v<version>` release.
 
 ## License
 
